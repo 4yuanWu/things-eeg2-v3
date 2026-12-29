@@ -1,0 +1,41 @@
+{
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "variants": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "primary": "D",
+  "batch": 1000,
+  "lr": 0.0002,
+  "betas": [
+    0.5,
+    0.999
+  ],
+  "epochs": 200,
+  "patience": 20,
+  "temperature": 0.07,
+  "evaluation": "200 original centers, raw dot with normalized EEG",
+  "selection": "minimum ten-rotation mean validation CE, earliest tie",
+  "prototype_weight": 0.1,
+  "teacher_weight": 0.1
+}

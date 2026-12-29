@@ -1,4 +1,17 @@
-# THINGS-EEG2 V3 · 200 类零样本视觉解码
+# THINGS-EEG2 · 200 类零样本视觉解码
+
+## V4 当前实验
+
+请先看 [V4 运行说明](v4/README.md)。在已有 V3 仓库根目录更新代码，沿用原来的数据路径和 PyTorch 环境。若新开终端且数据位于仓库旁边的 `data`，先执行 `export V4_DATA="$(cd ../data && pwd)"`。
+
+```bash
+git pull --ff-only
+python v4/check.py && python -u v4/pipeline.py screen --gpus 2
+```
+
+第一轮只对比 A/B，暂时无需下载新模型。完成后回传 `v4_screen_return.zip`，保留 `results_v3/` 和 `results_v4/`。下方是上一版 V3 的独立运行步骤。
+
+## V3 历史实验
 
 在同一时空卷积编码器上对比四组设置，分别检验训练期类别文本监督和随机通道遮蔽。推理时用 EEG 表征与固定的 NICE 图像类别中心打分。仓库包含运行代码、配置、训练图像文件名和类别映射、冻结的 CLIP 类别文本向量及核验记录。原始 EEG、照片、正式图像特征、模型权重和实验结果均需另行准备或生成。
 
