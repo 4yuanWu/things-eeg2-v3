@@ -1,6 +1,16 @@
 # THINGS-EEG2 · 200 类零样本视觉解码
 
-## V4 当前实验
+## V5 候选偏置校准
+
+已有 V4 的十名被试和四组验证权重时，在原仓库根目录执行下面一条命令。无需重新训练或提取 EVA。
+
+```bash
+python -u v5/calibrate.py screen --gpus 2
+```
+
+第一轮回传 `v5_calibration_screen_return.zip`。所需文件、偏置计算方法和单独运行的后续消融见 [V5 运行说明](v5/README.md)。
+
+## V4 原始实验
 
 请先看 [V4 运行说明](v4/README.md)。在已有 V3 仓库根目录更新代码，沿用原来的数据路径和 PyTorch 环境。若新开终端且数据位于仓库旁边的 `data`，先执行 `export V4_DATA="$(cd ../data && pwd)"`。
 
